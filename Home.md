@@ -7,7 +7,7 @@ Welcome to the official wiki of the Telegram Real Estate Smart Bot System.
 This project is developed to help users browse and manage real estate properties directly through Telegram.
 
 ### 🤖 Bot Handle
-@YourBotName
+@buyssellchart_bot
 
 ---
 
