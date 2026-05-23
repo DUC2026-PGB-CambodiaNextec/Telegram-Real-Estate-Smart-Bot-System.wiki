@@ -68,3 +68,59 @@ Uses SQLite Database for:
 
 ```bash
 pip install -r requirements.txt
+
+
+
+# 🤖 Bot Commands
+
+## User Commands
+
+| Command | Description |
+|----------|-------------|
+| /start | Start the bot |
+| /menu | Open main menu |
+| /help | Show help information |
+| /contact | Contact admin |
+
+---
+
+## Property Categories
+
+- 🏠 Borey
+- 🏡 Villa
+- 🏢 Apartment
+- 🌆 Condo
+- 🏬 Shop House
+- 🏗 Land
+
+---
+
+## Features
+
+- Real estate browsing
+- Property search
+- Customer information collection
+- Visit booking
+- Automatic database storage
+- Admin monitoring
+
+
+# ☁️ Deployment Guide
+
+## Requirements
+
+- Python 3
+- GitHub Account
+- Render Account
+- Telegram Bot Token
+
+---
+
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+
+
+
+python src/app.py
