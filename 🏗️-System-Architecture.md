@@ -34,3 +34,44 @@ SQLite Database
 - SQLite Database
 - PDF Storage
 - CSV Export Files
+
+# Database ERD & Schema
+
+## Users Table
+
+| Field | Type |
+|---------|---------|
+| telegram_id | INTEGER |
+| telegram_name | TEXT |
+| username | TEXT |
+| role | TEXT |
+| phone | TEXT |
+| address | TEXT |
+
+---
+
+## Leads Table
+
+| Field | Type |
+|---------|---------|
+| id | INTEGER |
+| telegram_id | INTEGER |
+| customer_name | TEXT |
+| phone | TEXT |
+| property_name | TEXT |
+| property_price | TEXT |
+| payment_type | TEXT |
+| visit_date | TEXT |
+| deposit_status | TEXT |
+
+---
+
+## Activity Logs Table
+
+| Field | Type |
+|---------|---------|
+| id | INTEGER |
+| telegram_id | INTEGER |
+| action | TEXT |
+| detail | TEXT |
+| created_at | TEXT |
