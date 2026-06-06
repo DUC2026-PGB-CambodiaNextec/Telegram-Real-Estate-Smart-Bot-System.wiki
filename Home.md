@@ -1,36 +1,41 @@
-# System Architecture
+# Telegram Real Estate Smart Bot System
 
-## Architecture Overview
+## Introduction
 
-The system follows a client-server architecture.
+Telegram Real Estate Smart Bot System is an automated platform developed to assist users in browsing real estate properties, submitting inquiries, booking property visits, and communicating with staff through Telegram.
 
-Customer
-↓
-Telegram Application
-↓
-Telegram Bot API
-↓
-Python Application
-↓
-SQLite Database
+The system is designed to improve customer engagement, simplify lead management, and provide real-time communication between customers and property administrators.
 
-## Components
+---
 
-### User Layer
+## Main Objectives
 
-- Telegram Users
-- Staff
-- Administrators
+- Property browsing
+- Lead collection
+- Customer support
+- Visit scheduling
+- Deposit booking management
+- Administrative reporting
+- Broadcast communication
 
-### Application Layer
+---
 
-- Telegram Bot
-- Business Logic
-- Lead Management Module
-- Payment Module
+## Technologies Used
 
-### Data Layer
-
+- Python
+- Telegram Bot API
 - SQLite Database
-- PDF Storage
-- CSV Export Files
+- ReportLab PDF Generator
+- CSV Export
+- GitHub
+
+---
+
+## Documentation
+
+- Project Overview
+- System Architecture
+- User Guide
+- Database Design
+- API Documentation
+- Installation Guide
