@@ -1,49 +1,36 @@
-# 🏗️ System Architecture
+# System Architecture
 
-## 📌 System Flow
+## Architecture Overview
 
-The Telegram Real Estate Smart Bot System follows this process:
+The system follows a client-server architecture.
 
-User → Telegram Bot → Python Application → Database
+Customer
+↓
+Telegram Application
+↓
+Telegram Bot API
+↓
+Python Application
+↓
+SQLite Database
 
----
+## Components
 
-## 🔄 Conversation Flowcharts
+### User Layer
 
-### Step 1
-User starts bot using `/start`
+- Telegram Users
+- Staff
+- Administrators
 
-### Step 2
-Bot displays menu:
-- Browse Property
-- Contact Admin
-- View Prices
-- Book Visit
+### Application Layer
 
-### Step 3
-User selects category
+- Telegram Bot
+- Business Logic
+- Lead Management Module
+- Payment Module
 
-### Step 4
-Bot shows property information
+### Data Layer
 
-### Step 5
-User submits request
-
-### Step 6
-System stores data in SQLite database
-
----
-
-## ⚙️ Components
-
-### Telegram API
-Handles communication with users.
-
-### Python Backend
-Processes bot logic.
-
-### SQLite Database
-Stores user and property information.
-
-### Hosting Service
-Keeps the bot online 24/7.
+- SQLite Database
+- PDF Storage
+- CSV Export Files
