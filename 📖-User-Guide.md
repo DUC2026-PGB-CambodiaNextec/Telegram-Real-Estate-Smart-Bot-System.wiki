@@ -1,47 +1,30 @@
-# 📖 User Guide
+# User Guide
 
-## 🚀 Getting Started
+## Starting the Bot
 
-### Step 1
-Open Telegram
+Use:
 
-### Step 2
-Search bot username:
-@YourBotName
+/start
 
-### Step 3
-Press Start button
+## Browse Properties
 
----
+1. Select property type.
+2. Choose property.
+3. Review details.
 
-## 🏠 Main Features
+## Submit Inquiry
 
-### Browse Properties
-View available real estate listings.
+1. Enter full name.
+2. Enter phone number.
+3. Enter address.
+4. Select visit date.
 
-### View Prices
-Check property pricing information.
+## Deposit Payment
 
-### Book Visits
-Request property visits.
+1. Choose deposit option.
+2. Scan KHQR.
+3. Confirm payment.
 
-### Contact Admin
-Communicate directly with administrators.
+## Contact Staff
 
----
-
-## 📱 Commands
-
-| Command | Description |
-|------|------|
-| /start | Start bot |
-| /help | Show help |
-| /menu | Open menu |
-
----
-
-## ⚠️ Notes
-
-- Internet connection required
-- Telegram account required
-- Some features require admin approval
+Use the support menu to contact staff directly.
