@@ -1,51 +1,33 @@
-# 📋 Project Charter
+# Project Charter
 
 ## Project Name
+
 Telegram Real Estate Smart Bot System
 
----
+## Project Sponsor
 
-## 📌 Project Description
+Real Estate Company
 
-This project develops a Telegram bot that helps customers search and interact with real estate listings automatically.
+## Project Manager
 
----
+Project Team
 
-## 🎯 SMART Objectives
+## Objectives
 
-### Specific
-Develop a Telegram bot for browsing and managing real estate properties.
+- Improve customer communication
+- Automate lead collection
+- Reduce manual work
 
-### Measurable
-The system should support:
-- Property browsing
-- Customer lead collection
-- Visit requests
-- Database storage
+## Deliverables
 
-### Achievable
-The project uses Python and Telegram Bot API.
+- Telegram Bot
+- Database System
+- PDF Reporting
+- Admin Dashboard
+- User Documentation
 
-### Relevant
-The system helps automate real estate business communication.
+## Success Criteria
 
-### Time-Bound
-The project will be completed according to semester schedule.
-
----
-
-## 👨‍💻 Team Members
-
-- Student 1
-- Student 2
-- Student 3
-
----
-
-## 📅 Timeline
-
-| Week | Task |
-|------|------|
-| Week 7 | System Architecture |
-| Week 8-9 | Database ERD |
-| Week 10 | Logic Flowcharts |
+- Stable operation
+- Accurate lead recording
+- Successful report generation
