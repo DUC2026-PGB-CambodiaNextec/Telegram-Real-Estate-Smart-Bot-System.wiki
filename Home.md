@@ -1,51 +1,41 @@
-# 🏠 Home
+# Telegram Real Estate Smart Bot System
 
-## Telegram Real Estate Smart Bot System
+## Introduction
 
-Welcome to the official wiki of the Telegram Real Estate Smart Bot System.
+Telegram Real Estate Smart Bot System is an automated platform developed to assist users in browsing real estate properties, submitting inquiries, booking property visits, and communicating with staff through Telegram.
 
-This project is developed to help users browse and manage real estate properties directly through Telegram.
-
-### 🤖 Bot Handle
-@buyssellchart_bot
+The system is designed to improve customer engagement, simplify lead management, and provide real-time communication between customers and property administrators.
 
 ---
 
-## 📌 Project Overview
+## Main Objectives
 
-Telegram Real Estate Smart Bot System is a smart automation platform designed for:
-
-- Real estate businesses
-- Property management
-- Customer interaction
-- Automated lead collection
-
-The bot allows users to:
-
-- Browse properties
-- View prices
-- Select payment methods
-- Request visits
-- Contact administrators
+- Property browsing
+- Lead collection
+- Customer support
+- Visit scheduling
+- Deposit booking management
+- Administrative reporting
+- Broadcast communication
 
 ---
 
-## 🎯 Main Objectives
+## Technologies Used
 
-- Improve customer interaction
-- Automate property inquiries
-- Store customer information automatically
-- Provide 24/7 service
-- Reduce manual workload
-
----
-
-## ⚙️ Technologies Used
-
-- Python 3
+- Python
 - Telegram Bot API
 - SQLite Database
-- python-telegram-bot
-- python-dotenv
+- ReportLab PDF Generator
+- CSV Export
 - GitHub
-- Render Cloud Hosting
+
+---
+
+## Documentation
+
+- Project Overview
+- System Architecture
+- User Guide
+- Database Design
+- API Documentation
+- Installation Guide
